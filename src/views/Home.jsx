@@ -17,7 +17,7 @@ const Home = () => {
       )}
 
       <AggregateApi />
-      <TestAuthApi />
+      {/* <TestAuthApi /> */}
     </Fragment>
   );
 };

@@ -1,6 +1,7 @@
 import { useAuth0 } from "@auth0/auth0-react";
 import { useState } from "react";
 import { Alert, Button, Card, CardBody, Form, FormGroup, Input, Label } from "reactstrap";
+import JsonViewer from "./JsonViewer";
 
 const TestAuthApi = () => {
   const { getAccessTokenSilently } = useAuth0();
@@ -90,12 +91,7 @@ const TestAuthApi = () => {
           </Alert>
         )}
 
-        {result && (
-          <div className="mt-3">
-            <h5>API Response:</h5>
-            <span>{JSON.stringify(result, null, 2)}</span>
-          </div>
-        )}
+        <JsonViewer data={result} title="BuildShip API Response" />
       </CardBody>
     </Card>
   );
